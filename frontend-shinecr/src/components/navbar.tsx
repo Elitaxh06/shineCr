@@ -146,7 +146,7 @@ export function Navbar() {
                 <div className="mt-auto pt-8">
                   <Button
                     asChild
-                    className="w-full rounded-full bg-cyan-500 text-white font-bold hover:bg-cyan-600"
+                    className="w-full bg-cyan-500 text-white font-bold hover:bg-cyan-600"
                     onClick={() => setIsOpen(false)}
                   >
                     <Link to="/#servicios">Reservar ahora</Link>

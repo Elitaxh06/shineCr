@@ -58,7 +58,7 @@ export default function BookingCalendar({ selectedService }: BookingCalendarProp
 
     if (method === "whatsapp") {
       const message = encodeURIComponent(bookingMessage)
-      window.open(`https://wa.me/50684800828?text=${message}`, "_blank")
+      window.open(`https://wa.me/50683745485?text=${message}`, "_blank")
     } else {
       const subject = encodeURIComponent(`Reserva de ${selectedService}`)
       const body = encodeURIComponent(bookingMessage)

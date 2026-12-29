@@ -7,27 +7,37 @@ import  WhatsAppButton  from "../../components/WhatsappFixed"
 import { Button } from "../../components/ui/button"
 import { ArrowLeft, ArrowRight, Sparkles, ChevronLeft } from "lucide-react"
 import { Link } from "react-router-dom"
-import carrro_sucio_2 from "../../../public/img/carro-sucio-2.jpeg"
-import carrro_limpio_2 from "../../../public/img/carro-limpio-2.jpeg"
-import carrro_sucio_1 from "../../../public/img/carro-sucio-1.jpeg"
-import carrro_limpio_1 from "../../../public/img/carro-limpio-1.jpeg"
+import carro_sucio_2 from "../../../public/img/carro-sucio-2.jpeg"
+import carro_limpio_2 from "../../../public/img/carro-limpio-2.jpeg"
+import carro_sucio_1 from "../../../public/img/carro-sucio-1.jpeg"
+import carro_limpio_1 from "../../../public/img/carro-limpio-1.jpeg"
+// import carro_sucio_3 from "../../../public/img/carro-sucio-3.jpeg"
+// import carro_limpio_3 from "../../../public/img/carro-limpio-3.jpeg"
 const galleryItems = [
   {
     id: 1,
     title: "SUV 4X4",
     description: "Lavado express con encerado",
     service: "Completo",
-    beforeImage: carrro_sucio_1,
-    afterImage: carrro_limpio_1,
+    beforeImage: carro_limpio_1,
+    afterImage: carro_sucio_1,
   },
   {
     id: 2,
     title: "SUV mediano",
     description: "Limpieza completa interior y exterior",
     service: "Completo",
-    beforeImage: carrro_sucio_2,
-    afterImage: carrro_limpio_2,
+    beforeImage: carro_limpio_2,
+    afterImage: carro_sucio_2,
   },
+  // {
+  //   id: 3,
+  //   title: "SUV mediano",
+  //   description: "Limpieza completa interior y exterior",
+  //   service: "Completo",
+  //   beforeImage: carro_limpio_3,
+  //   afterImage: carro_sucio_3,
+  // },
 
 
 ]
